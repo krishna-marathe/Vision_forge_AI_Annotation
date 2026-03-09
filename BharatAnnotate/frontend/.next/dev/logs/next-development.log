@@ -1,0 +1,148 @@
+[00:00:01.220] Server  LOG     ✓ Ready in 784ms
+[00:00:12.583] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:01:02.412] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:01:16.132] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:01:27.165] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:02:06.095] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:02:10.588] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:02:30.062] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[00:02:31.711] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[00:02:31.712] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[00:02:48.149] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[00:02:59.190] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:05:30.854] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:18:55.497] Server  LOG     ✓ Compiled in 17ms
+[00:18:59.005] Server  LOG     ✓ Compiled in 6ms
+[00:19:01.074] Server  LOG     ✓ Compiled in 11ms
+[00:19:01.407] Browser LOG     Refreshing page data due to server-side change
+[00:19:03.257] Server  LOG     ✓ Compiled in 19ms
+[00:19:05.516] Server  LOG     ✓ Compiled in 8ms
+[00:19:07.555] Server  LOG     ✓ Compiled in 14ms
+[00:20:04.979] Server  LOG     ✓ Compiled in 10ms
+[00:20:07.339] Server  LOG     ✓ Compiled in 6ms
+[00:42:19.709] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:42:21.248] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:42:22.412] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:42:29.392] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:44:59.535] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[00:52:29.021] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:54:08.800] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:54:18.759] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[00:58:21.179] Server  LOG     ✓ Compiled in 37ms
+[00:58:22.414] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:58:37.049] Server  LOG     ✓ Compiled in 34ms
+[00:59:34.699] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <PathnameContextProviderAdapter router={{sdc:{},sbc:{}, ...}} isAutoExport={true}>
+      <App pageProps={{}} Component={function LoginPage} err={undefined} router={{sdc:{},sbc:{}, ...}}>
+        <LanguageProvider>
+          <Ie>
+          <LoginPage>
+            <Head>
+            <div style={{display:"grid", ...}}>
+              <div>
+              <div style={{...}}>
+                <div style={{width:"100%", ...}}>
+                  <h2>
+                  <p>
+                  <form onSubmit={function handleSubmit}>
+                    <div className="form-group">
+                      <label>
+                      <input
+                        name="username"
+                        value=""
+                        onChange={function handleChange}
+                        className="form-input"
+                        placeholder="e.g. arjun_annotator"
+                        required={true}
+                        autoComplete="username"
+-                       fdprocessedid="af3s3"
+                      >
+                    <div className="form-group">
+                      <label>
+                      <input
+                        name="password"
+                        value=""
+                        onChange={function handleChange}
+                        className="form-input"
+                        type="password"
+                        placeholder="••••••••"
+                        required={true}
+                        autoComplete="current-password"
+-                       fdprocessedid="i056vb"
+                      >
+                    <button
+                      type="submit"
+                      className="btn btn-primary btn-full btn-lg"
+                      disabled={false}
+                      id="auth-submit-btn"
+-                     fdprocessedid="6a7f9k"
+                    >
+                  <div style={{...}}>
+                    <button
+                      onClick={function onClick}
+                      style={{background:"none",border:"none",color:"#fb923c",cursor:"pointer",fontWeight:700,fontSize:"0.9rem",fontFamily:"inh..."}}
+-                     fdprocessedid="05ow7d"
+                    >
++                     Sign up
+                  ...
+      ...
+
+[00:59:39.498] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[00:59:55.188] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[01:00:24.942] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[01:07:05.019] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[01:07:23.260] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[01:25:02.833] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[01:27:58.386] Server  LOG     ✓ Compiled in 20ms
+[01:28:17.259] Server  LOG     ✓ Compiled in 12ms
+[01:28:44.271] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[01:31:15.383] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[01:33:36.937] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[01:33:42.428] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[01:35:36.148] Browser ERROR   uncaughtError: Error: Minified React error #299; visit https://reactjs.org/docs/error-decoder.html?invariant=299 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+[01:39:53.304] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[01:39:54.935] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[01:39:57.803] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[01:45:56.580] Server  LOG     ✓ Compiled in 26ms
+[01:53:07.005] Server  LOG     ✓ Compiled in 10ms
+[01:58:31.938] Server  LOG     ✓ Compiled in 22ms
+[01:58:48.879] Server  LOG     ✓ Compiled in 11ms
+[02:02:53.306] Server  LOG     ✓ Compiled in 23ms
+[02:03:41.347] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:04:38.238] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[02:04:38.238] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:05:27.738] Server  LOG     ✓ Compiled in 36ms
+[02:06:50.148] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[02:06:50.148] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:06:52.033] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:07:03.677] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:07:23.273] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:07:40.685] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:07:56.220] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:08:10.290] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:08:27.816] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:19:40.620] Server  LOG     ✓ Compiled in 63ms
+[02:19:41.410] Browser LOG     Refreshing page data due to server-side change
+[02:19:41.410] Browser LOG     Refreshing page data due to server-side change
+[02:25:19.146] Server  LOG     ✓ Compiled in 15ms
+[02:28:28.338] Server  LOG     ✓ Compiled in 40ms
+[02:33:04.635] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[02:33:04.635] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:33:05.829] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:33:05.829] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[02:33:07.290] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:33:07.290] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border
+[02:33:08.661] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderColor border
+[02:33:08.661] Browser ERROR   %s a style property during rerender (%s) when a conflicting property is set (%s) can lead to styling bugs. To avoid this, don't mix shorthand and non-shorthand properties for the same value; instead, replace the shorthand with separate values. Removing borderStyle border

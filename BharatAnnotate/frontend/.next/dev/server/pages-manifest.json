@@ -1,0 +1,9 @@
+{
+  "/": "pages/index.js",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/admin": "pages/admin.js",
+  "/annotate": "pages/annotate.js",
+  "/dashboard": "pages/dashboard.js",
+  "/leaderboard": "pages/leaderboard.js"
+}
